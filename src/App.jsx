@@ -4,6 +4,7 @@ import { languages } from "./languages";
 import { getFarewellText, getRandomWord } from "../utils";
 
 import { useState } from "react";
+import ReactConfetti from "react-confetti";
 
 export default function App() {
   const [word, setWord] = useState(getRandomWord);
@@ -118,6 +119,7 @@ export default function App() {
 
   return (
     <main className="main">
+      {isGameWon && <ReactConfetti />}
       <Header />
       <div
         style={{
