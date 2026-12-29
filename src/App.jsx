@@ -137,7 +137,11 @@ export default function App() {
 
       <div className="word">{letterElements}</div>
       <div className="keyboard">{keyElements}</div>
-      {isGameOver && <button className="newgame" onClick={startNewGame}>New Game</button>}
+      {isGameOver && (
+        <button className="newgame" onClick={startNewGame}>
+          New Game
+        </button>
+      )}
     </main>
   );
 }
